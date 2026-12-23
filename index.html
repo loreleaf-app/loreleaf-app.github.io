@@ -1146,5 +1146,20 @@ const desk=document.createElement('div');desk.id='deskbg';document.body.appendCh
 const _r3=render;
 render=function(){document.body.classList.toggle('deskOn',view==='edit'&&!!me);return _r3.apply(this,arguments)};
 })();
+  </script>
+<script>
+(function(){
+var IC=['<path class="b" d="M11.5 12.5L3.0 5.0L3.0 12.5L11.5 20.0z"/><path class="b" d="M28.5 12.5L37.0 5.0L37.0 12.5L28.5 20.0z"/><path class="b" d="M11.5 13.0L28.5 13.0L28.5 25.0L11.5 25.0z"/><path class="b" d="M12.5 24.0L27.5 24.0L35.0 34.0L22.5 34.0L20.0 30.0L17.5 34.0L5.0 34.0z"/><path class="b" d="M20.0 1.0L30.5 11.0L20.0 21.0L9.5 11.0z"/><path class="f" d="M3 12.5l6.5 5M37 12.5l-6.5 5M14.5 21.5l5.5 4 5.5-4M16.2 24L12 34M23.8 24L28 34M11.5 24h17"/><path class="f" d="M13 37.2h14M5 2l1.5 1.5M35 2l-1.5 1.5M2.5 30l2.5 1M37.5 30l-2.5 1"/><path d="M14.8 10.8l2-2.2 2 2.2M21.2 10.8l2-2.2 2 2.2"/><path class="mo" d="M17.6 14.2h4.8l-.6 2.4q-1.8 1.6-3.6 0z"/>','<path class="b" d="M2.0 11.0L11.5 11.0L28.5 11.0L38.0 11.0L38.0 27.5L28.5 27.5L28.5 37.0L11.5 37.0L11.5 27.5L2.0 27.5z"/><path class="b" d="M20.0 1.5L30.5 11.5L20.0 21.5L9.5 11.5z"/><path class="f" d="M11.5 28.2l8.5 8.8 8.5-8.8M2 20l7.5 7.5M38 20l-7.5 7.5"/><circle class="d" cx="16.8" cy="10.8" r="1.4"/><circle class="d" cx="23.2" cy="10.8" r="1.4"/><path d="M17.6 15.6h4.8"/>','<path class="b" d="M2.0 11.0L6.8 10.4L11.5 11.0L15.8 10.3L20.0 11.8L24.2 10.4L28.5 11.0L33.2 10.4L38.0 11.0L38.7 16.5L37.5 22.0L38.0 27.5L33.2 26.9L28.5 27.5L27.8 32.2L28.5 37.0L24.2 36.2L20.0 37.4L15.8 36.5L11.5 37.0L11.9 32.2L11.5 27.5L6.8 26.7L2.0 27.5L2.7 22.0L1.6 16.5z"/><path class="b" d="M20.0 1.5L30.5 11.5L20.0 21.5L9.5 11.5z"/><path class="f" d="M11.5 28.2l8.5 8.8 8.5-8.8M3 22l6 4M37 17l-6 4M15 30l5-3 6 4"/><path d="M14.2 8.6l3.8 2.4-3.8 2.4M25.8 8.6l-3.8 2.4 3.8 2.4"/><path class="mo" d="M16.6 15h6.8l-1.1 3.6h-4.6z"/><path class="f" d="M17.6 16.8h4.8"/>'];
+var app=document.getElementById('app');if(!app)return;
+function fix(){
+  var c=document.getElementById('cd');if(!c)return;
+  c.querySelectorAll('.pk').forEach(function(b,i){
+    var s=b.querySelector('svg');
+    if(s&&IC[i]&&s.getAttribute('data-v')!=='2'){s.innerHTML=IC[i];s.setAttribute('data-v','2')}
+  });
+}
+new MutationObserver(fix).observe(app,{childList:true,subtree:true});
+})();
+</script>
 </body>
 </html>
