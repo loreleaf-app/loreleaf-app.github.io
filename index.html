@@ -744,7 +744,7 @@ var _r=render;
 render=function(){var p=_r.apply(this,arguments);Promise.resolve(p).then(fixHelp);return p};
 })();
 </script>
-  <style>
+    <style>
 .diw{position:relative;padding:22px 20px 26px;color:var(--ink);background-color:var(--paper);
   background-image:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0) 40%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='a'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .42 0 0 0 0 .28 0 0 0 .16 0'/%3E%3C/filter%3E%3Cfilter id='b'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012 .6' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .55 0 0 0 0 .46 0 0 0 0 .3 0 0 0 .2 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23a)'/%3E%3Crect width='100%25' height='100%25' filter='url(%23b)'/%3E%3C/svg%3E");
   clip-path:polygon(0 0,calc(100% - 34px) 0,100% 34px,100% 100%,0 100%)}
@@ -1146,6 +1146,5 @@ const desk=document.createElement('div');desk.id='deskbg';document.body.appendCh
 const _r3=render;
 render=function(){document.body.classList.toggle('deskOn',view==='edit'&&!!me);return _r3.apply(this,arguments)};
 })();
-</script>
 </body>
 </html>
